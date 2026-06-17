@@ -64,7 +64,7 @@ Face Landmark Detection
 ```
 
 ---
-
+```text
 ## Project Structure
 
 
@@ -123,7 +123,7 @@ SafeDrive/
 ├── uv.lock
 └── .gitignore
 
-
+```
 
 ---
 
